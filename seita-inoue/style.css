@@ -1,0 +1,107 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #1a1a1a;
+  overflow-x: hidden;
+  line-height: 0;
+}
+
+.site-wrapper {
+  width: 100%;
+  margin: 0 auto;
+}
+
+/* 상단 네비게이션 바 (원본 디자인 그대로 유지, 스크롤 시 상단 고정) */
+.top-bar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+  background-color: #9900ff;
+}
+
+.top-bar__inner {
+  position: relative;
+  width: 100%;
+}
+
+.top-bar__img {
+  display: block;
+  width: 100%;
+  height: auto;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+.nav-hitbox {
+  position: absolute;
+  display: block;
+  cursor: pointer;
+  border-radius: 999px;
+  text-decoration: none;
+  background: transparent;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.nav-hitbox:focus-visible {
+  outline: 3px solid #ffffff;
+  outline-offset: 2px;
+}
+
+/* 측정된 원본 이미지 내 각 버튼 비율 좌표 */
+.nav-seita {
+  left: 1.289%;
+  top: 7.746%;
+  width: 11.758%;
+  height: 85.211%;
+}
+
+.nav-home {
+  left: 42.813%;
+  top: 4.225%;
+  width: 10.039%;
+  height: 95.775%;
+}
+
+.nav-who {
+  left: 57.305%;
+  top: 1.408%;
+  width: 10.078%;
+  height: 98.592%;
+}
+
+.nav-highlight {
+  left: 71.836%;
+  top: 4.225%;
+  width: 10.195%;
+  height: 95.775%;
+}
+
+.nav-end {
+  left: 86.406%;
+  top: 4.225%;
+  width: 10.039%;
+  height: 95.775%;
+}
+
+/* 1번~6번 탭 섹션 (원본 그대로 세로 배치) */
+.tab-section {
+  width: 100%;
+  position: relative;
+}
+
+.tab-section img {
+  display: block;
+  width: 100%;
+  height: auto;
+  user-select: none;
+  -webkit-user-drag: none;
+}
